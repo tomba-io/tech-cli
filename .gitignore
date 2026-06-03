@@ -1,0 +1,7 @@
+tomba-tech
+*.exe
+*.test
+*.out
+dist/
+.env
+.env.local
